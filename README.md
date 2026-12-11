@@ -152,13 +152,13 @@ if original_bits > 0:
 ## Output:
 
 ### Print the characters and its huffmancode
-.
-<img width="260" height="56" alt="image" src="https://github.com/user-attachments/assets/6442b3d5-9e98-4dcc-bace-318087c5d678" />
 
+<img width="842" height="52" alt="Screenshot 2026-12-11 161416" src="https://github.com/user-attachments/assets/56b8a13e-35c3-43f3-b273-3de7d9e383d4" />
 
+<img width="857" height="203" alt="Screenshot 2026-12-11 161424" src="https://github.com/user-attachments/assets/1e4e0772-a8b1-4219-a8ba-a238037c0920" />
 
-.
-<img width="497" height="218" alt="image" src="https://github.com/user-attachments/assets/1391f1dd-9abb-4f14-99b9-bcc16d71cb25" />
+<img width="855" height="261" alt="Screenshot 2026-12-11 161437" src="https://github.com/user-attachments/assets/be6cf027-7ec0-4ef9-acf4-bfb0aff380d6" />
+
 
 
 
